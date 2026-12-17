@@ -6,7 +6,7 @@
 ![Course](https://img.shields.io/badge/Course-Phitron_Batch_10-orange?style=flat)
 [![Codeforces](https://img.shields.io/badge/Codeforces-shoayibul.islam.shithel-1f8acb?logo=codeforces&logoColor=white)](https://codeforces.com/profile/shoayibul.islam.shithel)
 [![HackerRank](https://img.shields.io/badge/HackerRank-shoayibul__islam1-2EC866?logo=hackerrank&logoColor=white)](https://www.hackerrank.com/profile/shoayibul_islam1)
-![Status](https://img.shields.io/badge/Status-In_Progress-success?style=flat)
+![Status](https://img.shields.io/badge/Status-Completed-brightgreen?style=flat)
 
 ---
 
